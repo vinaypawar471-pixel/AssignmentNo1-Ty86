@@ -1,11 +1,12 @@
-##dairy mangament systeam
+##Dairy mangament systeam
 
 ##Team Members
-- vinay pawar
-- prasad sawant
+- Vinay pawar
+- Prasad sawant
 - Vivek Navale
 
 ##Tools Used
 - GitHub
 - Node
 - HTML
+- Java

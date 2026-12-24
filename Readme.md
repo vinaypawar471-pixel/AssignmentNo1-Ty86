@@ -1,12 +1,11 @@
-##Dairy mangament systeam
-
-##Team Members
+## Dairy managment systeam
+## Team Members
 - Vinay pawar
 - Prasad sawant
-- Vivek Navale
-
-##Tools Used
-- GitHub
-- Node
-- HTML
-- Java
+- Vivek navale
+## Tool used
+- webtech
+- java
+- python
+- css
+  
